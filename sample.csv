@@ -1,0 +1,5 @@
+account,kind,privileged,owner,last_used
+staff-01,human,no,team-a,2026-06-20
+admin-02,human,yes,team-b,2026-04-01
+svc-03,service,no,,
+svc-04,service,yes,team-c,2026-06-30
