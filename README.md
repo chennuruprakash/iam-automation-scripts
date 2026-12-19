@@ -1,4 +1,8 @@
-# IAM automation · Offline account review
+# IAM automation
+
+[AI-assisted ticket triage](ticket-triage/) · Run a local Python model on synthetic IAM tickets and see when it requests human review.
+
+## Offline account review
 
 Which identities should an access reviewer examine first? This Python utility reads an export of active accounts and prints JSON findings. It makes no network requests or account changes.
 
